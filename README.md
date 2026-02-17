@@ -10,7 +10,7 @@ Junior Software Developer | React & Full-Stack Builder | Creative Technologist
 
 I’m a junior developer who believes technology should solve real problems, not just exist for the sake of code.
 
-I transitioned into tech after a life reset that forced me to rebuild from scratch. Since then, I’ve committed to coding daily, shipping projects consistently, and pushing myself into uncomfortable growth.
+I transitioned into tech because I wanted solve problems instead of being just a userer. Since then, I’ve committed to coding regularly, shipping projects consistently, and pushing myself into uncomfortable growth.
 
 I’m especially passionate about:
 - Building products that have social impact
@@ -49,6 +49,7 @@ Built with React, Map integrations, and real-time data features.
 
 ### Project/s I'm working on:
 A free mobile app for helping women track their health and symptoms, since all the good ones in the market now include paid subscriptions.
+
 ---
 
 ## 📈 What I'm Working Toward
