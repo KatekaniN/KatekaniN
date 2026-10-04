@@ -1,73 +1,51 @@
-<h1 align="center">Hi, I'm Katekani 👋🏾</h1>
+<h1 align="center">Katekani Nyamandi</h1>
 
 <p align="center">
-Junior Software Developer | React & Full-Stack Builder | Creative Technologist
+Software Engineer · React & TypeScript · Python & Flask · Integrations · Johannesburg, South Africa
 </p>
 
 ---
 
-## 🚀 About Me
+## About
 
-I’m a junior developer who believes technology should solve real problems, not just exist for the sake of code.
+I build web products and the services behind them. At work I own internal tools and integrations end to end: I take a problem from a support request or a stakeholder, design the fix, ship it, deploy it and support it in production. Outside work I build React and TypeScript apps with a social-impact angle, and I study Mathematics and Computer Science at UNISA.
 
-I transitioned into tech because I wanted solve problems instead of being just a userer. Since then, I’ve committed to coding regularly, shipping projects consistently, and pushing myself into uncomfortable growth.
+What I care about most in software:
 
-I’m especially passionate about:
-- Building products that have social impact
-- Frontend experiences that feel intentional and alive
-- Full-stack apps that solve real-world problems
-- Creative tech that blends storytelling and engineering
+- **Reliability once it leaves my machine.** Idempotent webhook handling, retries, health endpoints and logs that explain what happened.
+- **Interfaces people can actually use.** Accessible, responsive, fast on a phone.
+- **Small systems the team understands** over clever ones nobody wants to maintain.
 
-Currently focused on sharpening my React, Node.js, and system design skills while building portfolio-level projects that prove what I can do.
+## Featured projects
 
----
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Safe Spaces**](https://github.com/KatekaniN/safe-spaces) · [live](https://safe-spaces-361fa.web.app) | Installable, offline-capable PWA that helps people in South Africa find nearby support and safety resources. 100/100 Lighthouse accessibility. Started at the FNB App of the Year hackathon. | React, TypeScript, Firebase, Google Maps Places API, Workbox |
+| [**The Hive Mind**](https://github.com/KatekaniN/the-hive-mind) | My portfolio as a living force-directed graph, with a hand-written physics loop kept outside React's render cycle. | React, TypeScript, Vite, Framer Motion, Tailwind |
+| [**BookNiche**](https://github.com/KatekaniN/BookNiche) | Book discovery PWA. Traced a performance bottleneck and cut page load time by about 15% through caching and state changes. | React, TypeScript, Zustand, React Query, Tailwind |
+| [**Plantly**](https://github.com/KatekaniN/plantly) | Plant identification and care app using the camera and the PlantNet API, with watering reminders. | React Native, Expo, TypeScript, Zustand |
+| [**Cadbury Festive Globe**](https://github.com/KatekaniN/cadbury-globe-frontend) | Festive concept: a snow-globe UI that reads the mood in a selfie and suggests a gift. | React, Framer Motion, Express, Google Cloud Vision |
+| [**Stock price forecasting**](https://github.com/KatekaniN/time-series-stock-prices) | Interactive forecasting dashboard for historical stock data. | Python, Prophet, Streamlit, Plotly |
 
-## 🛠 Tech I Actually Use
+Most of my professional work (Flask integration services, webhook sync engines, a bulk-reassignment tool with dry-run and audit trail) lives in private client repositories.
 
-### Frontend
-React • Next.js • TypeScript • JavaScript • HTML • CSS • Tailwind • Redux • React Native
+## Tools I use
 
-### Backend
-Node.js • Express • Flask • REST APIs • GraphQL
+**Frontend:** React, TypeScript, JavaScript, Next.js, React Native (Expo and CLI), HTML, CSS, Sass, Tailwind, Zustand, PWAs and Workbox
 
-### Databases
-PostgreSQL • MongoDB • MySQL • SQLite • Firebase • Supabase
+**Backend and integration:** Python, Flask, Node.js, Express, REST, GraphQL, webhooks, background workers
 
-### Tooling & DevOps
-Git • GitHub Actions • GitLab CI • Docker • Vite • Webpack • NPM
+**Data:** PostgreSQL, MySQL, SQLite, MongoDB, Firebase and Firestore, Supabase
 
-### Testing
-Jasmine
+**Deployment and operations:** Docker, Render, AWS EC2, Ubuntu, Gunicorn, nginx, Papertrail, Git and GitHub, GitHub Actions, GitLab CI, Webpack, Postman
 
----
+**Testing:** pytest, Jasmine
 
-## 🌍 Featured Projects
+## Currently
 
-### 🔐 Safe Spaces
-A platform helping women find verified safe locations in South Africa.  
-Built with React, Map integrations, and real-time data features.
+- Studying Mathematics and Computer Science at UNISA
+- Looking for my first meaningful open-source contributions
 
-### Project/s I'm working on:
-A free mobile app for helping women track their health and symptoms, since all the good ones in the market now include paid subscriptions.
+## Contact
 
----
-
-## 📈 What I'm Working Toward
-
-- Becoming a strong mid-level full-stack engineer
-- Building scalable systems, not just MVPs
-- Contributing to meaningful tech in Africa
-- Mastering clean architecture and testing
-
----
-
-## 🤝 Let’s Connect
-
-[LinkedIn](https://linkedin.com/in/Katekanin)  
-Email: knyamandi99@gmail.com  
-
----
-
-<p align="center">
-“Build things that matter.”
-</p>
+[LinkedIn](https://linkedin.com/in/Katekanin) · knyamandi99@gmail.com
